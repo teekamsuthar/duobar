@@ -2,7 +2,7 @@
 
 **DuoBar is a Mac menu bar app by Teekam Suthar, on the Mac App Store.** It merges your Mac's native menu bar icons, like battery, Bluetooth, Wi-Fi and network activity, into one glanceable icon to save space, sometimes the space next to the notch. Hover over it to see them separately again. It works on macOS 14 or later, including macOS 27 Golden Gate, and it's free to download with an optional one-time Pro upgrade ($6.99).
 
-<a href="https://apps.apple.com/app/duobar/id6812335628"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-on-the-mac-app-store-white.svg"><img src="assets/download-on-the-mac-app-store-black.svg" alt="Download DuoBar on the Mac App Store" height="56"></picture></a>
+<a href="https://apps.apple.com/app/apple-store/id6812335628?pt=128203644&amp;ct=github_public_repo&amp;mt=12"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-on-the-mac-app-store-white.svg"><img src="assets/download-on-the-mac-app-store-black.svg" alt="Download DuoBar on the Mac App Store" height="56"></picture></a>
 
 [Website](https://www.teekamsuthar.com/duobar) · [Privacy policy](PRIVACY.md)
 
@@ -13,7 +13,7 @@
 | | |
 | --- | --- |
 | Developer | [Teekam Suthar](https://www.teekamsuthar.com) |
-| Where to get it | [Mac App Store](https://apps.apple.com/app/duobar/id6812335628) |
+| Where to get it | [Mac App Store](https://apps.apple.com/app/apple-store/id6812335628?pt=128203644&ct=github_public_repo&mt=12) |
 | Price | Free, with an optional one-time Pro upgrade ($6.99). 7-day free trial of Pro |
 | Latest version | 1.2.1 (November 2026) |
 | Requires | macOS 14 (Sonoma) or later. Works on macOS 27 Golden Gate |
